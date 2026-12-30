@@ -923,6 +923,12 @@ tbody td strong {
    =========================== */
 
 @media (max-width: 1024px) {
+  /* Keep the desktop nav on one line down to the mobile breakpoint */
+  .nav-links {
+    gap: 1rem;
+    white-space: nowrap;
+  }
+
   .feature-groups {
     gap: 2rem;
   }
